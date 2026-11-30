@@ -15,4 +15,5 @@
   { { State astra-staffing Single.0 } «state/astra-staffing/0.md» }
   { { State hosts Single.0 } «state/hosts/0.md» }
   { { State openai-abundance Single.0 } «state/openai-abundance/0.md» }
-  { { State timeline Single.0 } «state/timeline/0.md» } ]
+  { { State timeline Single.0 } «state/timeline/0.md» }
+  { { Knowledge refresh-thresholds Single.0 } «knowledge/refresh-thresholds/0.md» } ]
