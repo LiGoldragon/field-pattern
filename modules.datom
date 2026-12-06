@@ -7,6 +7,7 @@
   { { Role flow-watch Single.0 } «role/flow-watch/0.md» }
   { { Role flow-watch-verifier Single.0 } «role/flow-watch-verifier/0.md» }
   { { Role general-instructions Single.0 } «role/general-instructions/0.md» }
+  { { Role heartbeat Single.0 } «role/heartbeat/0.md» }
   { { Role illustrator-description Single.0 } «role/illustrator-description/0.md» }
   { { Role illustrator-faithfulness Single.0 } «role/illustrator-faithfulness/0.md» }
   { { Role illustrator-svg Single.0 } «role/illustrator-svg/0.md» }
