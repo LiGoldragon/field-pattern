@@ -27,7 +27,7 @@ flow-meta 'Configuration' | grep -o '{ { [A-Za-z]* [A-Za-z]* [A-Za-z]* } { [A-Za
 ```
 
 ```
-{ Direction Code }  { Mind coordinator Sol }  Coordinates Mind work for the Director: gates, releases, launches, retirements and the locks of cut threads.
+{ Operation Weaving }  { Field weaving Opus }  Weaving: configures, starts, refreshes, moves and takes down the faculties, on direction's word.
 { Direction System }  { Psyche direction Opus }  Direction: governs production for the living, directs the faculties, and decides what reaches design.
 ```
 
@@ -47,7 +47,7 @@ The recipient is handed the message with its next tool result, from the sender's
 
 ```
 Question.{
-  { Operation Assistance }
+  { Assistance Sol }
   3yi7
   «Is the build green?» }
 ```
