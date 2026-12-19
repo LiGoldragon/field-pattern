@@ -20,4 +20,5 @@
   { { State timeline Number.{ 0 1 0 } } «state:timeline:0.1.0.md» }
   { { Knowledge refresh-thresholds Number.{ 0 1 0 } } «knowledge:refresh-thresholds:0.1.0.md» }
   { { Knowledge flow-messaging-minimum Number.{ 0 1 1 } } «knowledge:flow-messaging-minimum:0.1.1.md» }
-  { { Knowledge herdr-cleanup Number.{ 0 1 0 } } «knowledge:herdr-cleanup:0.1.0.md» } ]
+  { { Knowledge herdr-cleanup Number.{ 0 1 0 } } «knowledge:herdr-cleanup:0.1.0.md» }
+  { { Mechanics enum-keyed-storage Number.{ 0 1 0 } } «mechanics:enum-keyed-storage:0.1.0.md» } ]
